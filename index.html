@@ -1,0 +1,174 @@
+align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px 25px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(150, 30, 70, 0.2);
+            border: 2px solid white;
+        }
+
+        .flowers {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #c2185b;
+            font-size: 38px;
+            margin: 10px 0;
+        }
+
+        .subtitle {
+            color: #9c3559;
+            font-size: 21px;
+            line-height: 1.6;
+        }
+
+        .heart {
+            color: #e91e63;
+            font-size: 35px;
+            animation: pulse 1.5s infinite;
+        }
+
+        button {
+            background: linear-gradient(135deg, #e91e63, #ff6090);
+            color: white;
+            border: none;
+            padding: 16px 28px;
+            font-size: 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(233, 30, 99, 0.3);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.4);
+        }
+
+        #message {
+            display: none;
+            margin-top: 25px;
+            padding: 20px;
+            background: #fff0f5;
+            border-radius: 20px;
+            color: #9c174b;
+            font-size: 20px;
+            line-height: 1.7;
+            animation: appear 0.8s ease;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #b34a6c;
+            font-size: 16px;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 30px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+
+            .card {
+                padding: 30px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="flowers">🌹🌷🌹</div>
+
+        <h1>С Днём матери!</h1>
+
+        <p class="subtitle">
+            Самой доброй, нежной и любимой маме
+        </p>
+
+        <div class="heart">♥</div>
+
+        <p class="subtitle">
+            Мамочка, этот маленький сайт<br>
+            создан специально для тебя!
+        </p>
+
+        <button onclick="showMessage()">
+            💌 Открыть поздравление
+        </button>
+
+        <div id="message">
+            🌸 Дорогая мамочка! 🌸
+            <br><br>
+            Спасибо тебе за твою любовь,
+            заботу и доброту.
+            <br>
+            Ты делаешь каждый мой день
+            счастливее и светлее.
+            <br><br>
+            Желаю тебе много радости,
+            улыбок, здоровья и исполнения
+            всех твоих желаний!
+            <br><br>
+            Ты самая лучшая мама на свете!
+            <br>
+            Я тебя очень сильно люблю! ❤️
+            <br><br>
+            🌹🌷🌹
+        </div>
+
+        <div class="footer">
+            Сделано с любовью ❤️
+        </div>
+
+    </div>
+
+    <script>
+        function showMessage() {
+            let message = document.getElementById("message");
+
+            if (message.style.display === "block") {
+                message.style.display = "none";
+            } else {
+                message.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
